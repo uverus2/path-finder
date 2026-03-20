@@ -78,7 +78,7 @@ class DataController extends BaseController implements DataInterface {
 }
 
 const ObjParserService = new ObjParser(
-  path.join(__dirname, "../data/josh-simple.obj"),
+  path.join(__dirname, "../data/environment.obj"),
 );
 
 export default new DataController(ObjParserService);

@@ -45,7 +45,7 @@ export function Visualiser() {
     ): Promise<void> => {
         try{
             const objLoader: OBJLoader = new OBJLoader(),
-                object = await objLoader.loadAsync( '/josh-simple.obj' );
+                object = await objLoader.loadAsync( '/environment.obj' );
 
             stageGroup.add(object);
 
