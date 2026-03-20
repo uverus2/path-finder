@@ -2,7 +2,7 @@ import {ChangeEvent} from "react";
 import {PathDataContextInterface} from "../../types/PathFinder";
 import {usePathContext} from "../../context/pathDataContext";
 
-export function VisualiserForm() {
+export function VisualiserDataFields() {
     const { pathParameters, setPathParameters }: PathDataContextInterface = usePathContext();
 
     const addPreferredRadius = (event: ChangeEvent<HTMLInputElement>) => {

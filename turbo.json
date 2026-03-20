@@ -7,6 +7,12 @@
       "outputs": ["dist/**"]
     },
     "lint": {},
+    "ts": {},
+    "test": {},
+    "test:watch": {
+      "persistent": true
+    },
+    "test:coverage": {},
     "dev": {
       "cache": false,
       "persistent": true

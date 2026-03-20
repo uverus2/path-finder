@@ -1,0 +1,13 @@
+{
+  "name": "@repo/types",
+  "license": "MIT",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./response": "./src/Response.ts",
+    "./pathData": "./src/PathFinder.ts"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  }
+}

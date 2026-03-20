@@ -2,6 +2,10 @@
   "extends": "@repo/typescript-config/vite.json",
   "include": ["src"],
   "compilerOptions": {
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "paths": {
+      "three/webgpu": ["./node_modules/three/build/three.webgpu.js"],
+      "three/tsl": ["./node_modules/three/build/three.tsl.js"]
+    }
   }
 }
