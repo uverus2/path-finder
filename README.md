@@ -4,6 +4,8 @@ Create an algorithm that finds an optimal 3D curve inside a volumetric
 mesh (OBJ file) connecting two points while respecting curvature
 constraints.
 
+![alt text](assets/Example.png "Title")
+
 ## System Requirements
 
 ![Node.js Version](https://img.shields.io/badge/node.js-v24.x-green?style=flat-square&logo=node.js)
